@@ -1,0 +1,20 @@
+### Version: 1.01.01
+- .toc files have been updated; Addon works with version: 12.0.1.
+- Some minor changes over the UI of options.
+
+---
+
+### Version: 1.01.00
+- Settings storage has changed; you will need to reconfigure the addon.
+- Localized the options UI into 5 languages: German, Spanish, French, Italian, and Portuguese.
+
+---
+
+### Version: 1.01
+- .toc file has been updated
+- Works with game version: 11.2.7
+
+---
+
+### Version: 1.00
+- So, It begins...
