@@ -41,3 +41,4 @@ When you logged in the game you can enter in the configuration with two ways.
 ---
 
 ### Full Change Log
+- [Full Change Log](https://github.com/Good-Mojo-Studio/mirrors-of-voodoo/wiki/Full-Change-Log)
