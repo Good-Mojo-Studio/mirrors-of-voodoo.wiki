@@ -1,3 +1,10 @@
+## Version: 1.02.00
+- .toc files have been updated; Addon works with version: 12.00.07
+- Some major changes over the Options UI; MOV tries to be pretty
+- Some major changes over the Options code; MOV tries to be slimmer
+
+---
+
 ## Version: 1.01.03
 - Some minor changes over the toc file.
 
