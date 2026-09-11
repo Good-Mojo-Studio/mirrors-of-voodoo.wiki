@@ -1,3 +1,8 @@
+## Version: 1.02.02
+- .toc files have been updated; Addon works with version: 12.01.00
+
+---
+
 ## Version: 1.02.01
 - Some minor changes over the Main code; MOV tries to be more accurate
 
