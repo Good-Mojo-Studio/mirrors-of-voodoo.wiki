@@ -1,3 +1,8 @@
+## Version: 1.02.03
+- .toc files have been updated; Addon works with version: 12.01.05
+
+---
+
 ## Version: 1.02.02
 - .toc files have been updated; Addon works with version: 12.01.00
 
